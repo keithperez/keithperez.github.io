@@ -1,6 +1,16 @@
 body {
     margin: 0;
     padding: 0;
+    background-color: antiquewhite;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:focus, a:hover {
+    color: green;
 }
 
 nav {
@@ -27,4 +37,104 @@ nav {
 .nav-item a:focus, .nav-item a:hover {
     color: blue;
     text-decoration: underline;
+}
+
+.name-header {
+    display: flex;
+    background-color: pink;
+    justify-content: center;
+    height: 500px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.name-header div {
+    padding: 30px;
+}
+
+.name-header h1 {
+    font-size: 50px;
+}
+
+.name-header img {
+    padding: 0px;
+    margin: 10px;
+    border-radius: 10px;
+    flex: 0 2 100px;
+}
+
+.my-name-here {
+    display: inline-block;
+    background-color: red;
+    margin: auto;
+    text-align: center;
+    flex: 1 1 100px;
+}
+
+.who-is-this {
+    display: flex;
+    background-color: aqua;
+    margin: 10px;
+    border-radius: 10px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.text-n-grid-container {
+    display: flex;
+    background-color: lightslategray;
+    border-radius: 10px;
+    margin: 10px;
+    flex-direction: column;
+    align-items: center;
+}
+
+ /* this is gonna be the first thing i try to make with that
+    "responsive design" lets hope it works
+    this is for small devices tho
+ */
+.small-portfolio {
+    display: grid;
+    height: 1000px;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    gap: 10px
+}
+
+.small-portfolio .portfolio-item {
+    display: flex;
+    background-color: orange;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.portfolio-item {
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+    transition: transform 300ms;
+}
+
+.portfolio-item:hover {
+    transform:
+        scale(1.1);
+}
+
+.portfolio-item h1 {
+    padding: 0px;
+    margin: 0px;
+}
+
+.portfolio-item h1 a {
+    text-decoration: none;
+}
+
+.portfolio-item h1 a:focus, .portfolio-item h1 a:hover {
+    color: red;
+}
+
+.one {
+    grid-column: 1/2;
+    grid-row: 1/2;
 }
