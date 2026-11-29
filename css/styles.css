@@ -94,7 +94,7 @@ header h2 {
     display: flex;
     align-items: center;
     flex-direction: column;
-    padding: 100px;
+    padding: 50px;
 }
 
 .portfolio-name {
@@ -137,7 +137,8 @@ header h2 {
     background-color: var(--primary-color);
     padding: 50px;
     border-radius: 10px;
-    width: 50%;
+    width: 75%;
+    max-width: 50%;
     margin: 50px;
 }
 
