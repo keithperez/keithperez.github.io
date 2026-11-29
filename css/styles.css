@@ -333,4 +333,29 @@ form {
         font-size: 30px;
     }
 
+    .name-content h2 {
+        font-size: 60px;
+        align-self: left;
+        
+    }
+
+    .main-name {
+        justify-content: space-evenly;
+    }
+
+    .main-name .name-content {
+        flex-grow: 0;
+    }
+
+    .main-name img {
+        /* margin: auto;
+        background-color: var(--primary-color);
+        padding: 25px;
+        border-radius: 10px;
+        width: 75%;
+        max-width: 50%;
+        margin: 50px; */
+        width: 30%;
+    }
+
 }
