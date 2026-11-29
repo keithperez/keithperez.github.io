@@ -135,7 +135,7 @@ header h2 {
 .main-name img {
     margin: auto;
     background-color: var(--primary-color);
-    padding: 50px;
+    padding: 25px;
     border-radius: 10px;
     width: 75%;
     max-width: 50%;
