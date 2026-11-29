@@ -77,6 +77,8 @@ header h2 {
     font-size: 30px;
     color: var(--text-color);
     text-decoration: none;
+    transition:
+        color 300ms;
 }
 
 .nav-item a:focus, .nav-item a:hover {
@@ -113,8 +115,13 @@ header h2 {
     text-decoration: none;
 }
 
+.portfolio-viewmore a h2 {
+    transition: transform 200ms, color 200ms;
+}
+
 .portfolio-viewmore a:hover h2, .portfolio-viewmore a:focus h2 {
     color: var(--secondary-color);
+    transform: scale(1.05);
 }
 
 .main-name .name-content {
@@ -150,6 +157,11 @@ header h2 {
     display: flex;
     flex-direction: column;
     border-radius: 5px;
+    transition: transform 200ms;
+}
+
+.portfolio-item:hover, .portfolio-item:focus {
+    transform: scale(1.05);
 }
 
 .portfolio-item img {
@@ -163,7 +175,12 @@ header h2 {
 }
 
 .content a {
-    text-decoration: none;
+    text-decoration: underline;
+    text-decoration-color: var(--text-color)
+}
+
+.content a h2 {
+    transition: color 200ms, text-decoration-color 200ms;
 }
 
 .content a:focus h2, .content a:hover h2 {
@@ -191,6 +208,11 @@ header h2 {
     justify-content: space-evenly;
     align-items: center;
     padding: 25px 50px;
+    transition: transform 200ms;
+}
+
+.sites-item:hover, .sites-item:focus {
+    transform: scale(1.05);
 }
 
 .sites-item img {
