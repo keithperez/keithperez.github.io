@@ -30,7 +30,7 @@ h1, h2, h3, h4, p {
 
 h1 {
     font-family: "Merriweather", sans-serif;
-    font-size: 50px;
+    font-size: 60px;
 }
 
 h2 {
@@ -53,7 +53,7 @@ p {
     font-size: 16px;
 }
 
-header {
+header h2 {
     background-color: var(--primary-color);
     padding: 25px 25px;
 }
@@ -117,6 +117,14 @@ header {
     color: var(--secondary-color);
 }
 
+.main-name .name-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 250px;
+    flex-grow: 1;
+}
+
 .main-name img {
     margin: auto;
     background-color: var(--primary-color);
@@ -131,7 +139,7 @@ header {
     grid-template-columns: 1fr;
     grid-auto-rows: 600px;
     gap: 20px;
-    margin: 30px 150px;
+    margin: 30px 100px;
 }
 
 .portfolio-item {
@@ -151,6 +159,7 @@ header {
     display: block;
     flex-grow: 1;
     margin: 10px 0px;
+    border-radius: 10px;
 }
 
 .content a {
@@ -210,4 +219,88 @@ header {
 
 .github h2, .linkedin h2, .itchio h2 {
     color: white;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+}
+
+form {
+    background-color: var(--primary-color);
+    width: 80%;
+    border-radius: 10px;
+}
+
+.form-section {
+    display: flex;
+    flex-grow: 1;
+    justify-content: space-between;
+    margin: 10px 5px;
+}
+
+.form-submission {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0px;
+}
+
+.form-submission button {
+    width: 25%;
+    height: 30px;
+    font-family: "DMSans", sans-serif;
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+}
+
+.form-submission button:hover, .form-submission button:focus {
+    background-color: var(--accent-color);
+}
+
+
+.form-section label {
+    font-family: "DMSans", sans-serif;
+}
+
+.form-section input, .form-section textarea {
+    width: 80%;
+    font-family: "DMSans", sans-serif;
+}
+
+.form-section textarea {
+    height: 300px;
+}
+
+@media (min-width: 800px) {
+    
+    .main-name {
+        flex-direction: row;
+    }
+
+    .portfolio-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-auto-rows: 500px;
+        gap: 20px;
+        margin: 30px 50px;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        background-color: var(--primary-color);
+    }
+
+    .navigation-bar {
+        background-color: var(--primary-color);
+        width: 55%;
+        max-width: 500px;
+        padding: 15px 0px;
+    }
+
+    .nav-list {
+        background-color: var(--primary-color);
+        justify-content: space-between;
+    }
+
 }

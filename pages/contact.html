@@ -12,16 +12,48 @@
 
         <header>
             <h2>Keith Perez</h2>
+            <nav class="navigation-bar">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="/index.html">home</a></li>
+                    <li class="nav-item"><a href="/pages/portfolio.html">portfolio</a></li>
+                    <li class="nav-item"><a href="/pages/sites.html">sites</a></li>
+                    <li class="nav-item current-page"><a href="/pages/contact.html">contact</a></li>
+                </ul>
+            </nav>
         </header>
 
-        <nav class="navigation-bar">
-            <ul class="nav-list">
-                <li class="nav-item"><a href="/index.html">home</a></li>
-                <li class="nav-item"><a href="/pages/portfolio.html">portfolio</a></li>
-                <li class="nav-item"><a href="/pages/sites.html">sites</a></li>
-                <li class="nav-item current-page"><a href="/pages/contact.html">contact</a></li>
-            </ul>
-        </nav>
+        <div class="portfolio-name">
+            <h2>Contact Me:</h2>
+            <h4>Email: keithperezprofessional@gmail.com</h4>
+        </div>
+
+        <div class="form-container">
+
+            <form>
+                <div class="form-section">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-section">
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" name="email" required>
+                </div>
+                <div class="form-section">
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-section">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <div class="form-submission">
+                    <button type="submit">
+                        Submit
+                    </button>
+                </div>
+            </form>
+
+        </div>
 
     </body>
 </html>
