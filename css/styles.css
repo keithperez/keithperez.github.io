@@ -1,140 +1,83 @@
+:root {
+    --primary-color: #93c47d;
+    --secondary-color: #4acfba;
+    --accent-color: #bbede6;
+    --background-color: #ede9ba;
+    --text-color: #415837;
+}
+
+@font-face {
+    font-family: "Merriweather";
+    src: url(../fonts/Merriweather-VariableFont_opsz\,wdth\,wght.ttf);
+}
+
+@font-face {
+    font-family: "DMSans";
+    src: url(../fonts/DMSans-VariableFont_opsz\,wght.ttf);
+}
+
 body {
-    margin: 0;
-    padding: 0;
-    background-color: antiquewhite;
-}
-
-a {
-    text-decoration: none;
-    color: white;
-}
-
-a:focus, a:hover {
-    color: green;
-}
-
-nav {
-    width: 100%;
-}
-
-.nav-list {
-    display: flex;
-    background-color: mediumspringgreen;
-    list-style-type: none;
-    justify-content: flex-end;
-}
-
-.nav-item {
-    padding: 20px;
-}
-
-.nav-item a {
-    color: red;
-    font-size: 28px;
-    text-decoration: none;
-}
-
-.nav-item a:focus, .nav-item a:hover {
-    color: blue;
-    text-decoration: underline;
-}
-
-.name-header {
-    display: flex;
-    background-color: pink;
-    justify-content: center;
-    height: 500px;
-    border-radius: 10px;
-    margin: 10px;
-}
-
-.name-header div {
-    padding: 30px;
-}
-
-.name-header h1 {
-    font-size: 50px;
-}
-
-.name-header img {
+    margin: 0px;
     padding: 0px;
-    margin: 10px;
-    border-radius: 10px;
-    flex: 0 2 100px;
+    background-color: var(--background-color);
 }
 
-.my-name-here {
-    display: inline-block;
-    background-color: red;
-    margin: auto;
-    text-align: center;
-    flex: 1 1 100px;
-}
-
-.who-is-this {
-    display: flex;
-    background-color: aqua;
-    margin: 10px;
-    border-radius: 10px;
-    flex-direction: column;
-    align-items: center;
-}
-
-.text-n-grid-container {
-    display: flex;
-    background-color: lightslategray;
-    border-radius: 10px;
-    margin: 10px;
-    flex-direction: column;
-    align-items: center;
-}
-
- /* this is gonna be the first thing i try to make with that
-    "responsive design" lets hope it works
-    this is for small devices tho
- */
-.small-portfolio {
-    display: grid;
-    height: 1000px;
-    grid-template-columns: 1fr;
-    grid-template-rows: 1fr 1fr 1fr 1fr;
-    gap: 10px
-}
-
-.small-portfolio .portfolio-item {
-    display: flex;
-    background-color: orange;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-}
-
-.portfolio-item {
-    padding: 10px;
-    border-radius: 10px;
-    margin: 10px;
-    transition: transform 300ms;
-}
-
-.portfolio-item:hover {
-    transform:
-        scale(1.1);
-}
-
-.portfolio-item h1 {
+h1, h2, h3, h4, p {
     padding: 0px;
     margin: 0px;
 }
 
-.portfolio-item h1 a {
+h1 {
+    font-family: "Merriweather", sans-serif;
+    font-size: 50px;
+}
+
+h2 {
+    font-family: "Merriweather", sans-serif;
+    font-size: 40px;
+}
+
+h3 {
+    font-family: "Merriweather", sans-serif;
+    font-size: 30px;
+}
+
+h4 {
+    font-family: "Merriweather", sans-serif;
+    font-size: 20px;
+}
+
+p {
+    font-family: "DMSans", sans-serif;
+    font-size: 16px;
+}
+
+header {
+    background-color: var(--primary-color);
+    padding: 25px 25px;
+}
+
+.navigation-bar {
+    background-color: var(--secondary-color);
+}
+
+.nav-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    background-color: var(--secondary-color);
+    list-style: none;
+    margin: 0px;
+    padding: 15px;
+}
+
+.nav-item a {
+    font-family: "DMSans";
+    font-size: 30px;
+    color: var(--text-color);
     text-decoration: none;
 }
 
-.portfolio-item h1 a:focus, .portfolio-item h1 a:hover {
-    color: red;
-}
-
-.one {
-    grid-column: 1/2;
-    grid-row: 1/2;
+.current-page a {
+    color: var(--accent-color);
 }
