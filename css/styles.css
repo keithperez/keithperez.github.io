@@ -74,7 +74,7 @@ header h2 {
 
 .nav-item a {
     font-family: "DMSans";
-    font-size: 30px;
+    font-size: 22px;
     color: var(--text-color);
     text-decoration: none;
     transition:
@@ -327,6 +327,10 @@ form {
     .nav-list {
         background-color: var(--primary-color);
         justify-content: space-between;
+    }
+
+    .nav-item a {
+        font-size: 30px;
     }
 
 }
