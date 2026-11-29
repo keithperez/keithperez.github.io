@@ -273,6 +273,8 @@ form {
     font-family: "DMSans", sans-serif;
     background-color: var(--secondary-color);
     border-radius: 10px;
+    color: var(--text-color);
+    transition: background-color 200ms;
 }
 
 .form-submission button:hover, .form-submission button:focus {
